@@ -1,194 +1,28 @@
-<div align="center">
+# Hi, I'm Nobi
 
-<!-- =========================
-     HERO
-     ========================= -->
+AI engineer in Dhaka (UTC+6). I take LLM systems from the first client call to a running deployment: scoping, system design, building and shipping. I'm working toward Forward Deployed Engineer and AI infrastructure roles.
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0F172A,75:0B3B5A,100:0891B2&height=220&section=header&text=AI%20Systems&fontSize=46&fontColor=FFFFFF&fontAlignY=35&desc=Reasoning%20%7C%20Agents%20%7C%20Retrieval%20%7C%20Inference%20%7C%20Execution&descAlignY=57&descSize=17&descColor=7DD3FC"
-  width="100%"
-  alt="AI Systems header"
-/>
+Right now I'm Jr. IT Executive at Alder Urban Development (remote), and I build [AURA](https://github.com/Adaptive-Intelligence-Research-Lab/AURA) at the Adaptive Intelligence Research Lab, which I founded.
 
-<table>
-<tr>
-<td width="25%" align="center">
+### What I'm building
 
-<a href="https://github.com/Nobi004">
+- **[AURA](https://github.com/Adaptive-Intelligence-Research-Lab/AURA)**: an open-source, offline-first agent runtime in Python 3.11 (asyncio, Pydantic). Event bus, capability registry, policy-based governance with an audit trail, and a DAG task scheduler with retries. v0.2.1, 309 tests, zero mypy errors.
+- **[Driftgate](https://github.com/Nobi004/driftgate)**: a zero-dependency Go CLI for LLM prompt regression testing. YAML test suites, Anthropic, Groq and Ollama providers, and CI-friendly runs.
+- **[SentraPulse](https://github.com/Nobi004/SentraPulse)**: API monitoring with deterministic anomaly detection, incident deduplication, and Gemini-written alert explanations that fall back to a template. 57 backend and 12 frontend tests in CI.
+- **[FormDesk](https://github.com/Nobi004/ai-connect)**: a Python MCP server with 5 tools that lets a visitor's own AI read scanned forms, with an approval step before a record is saved. CI tests it and deploys the Docker image.
+- **[CareerOS](https://careeros-seven-eta.vercel.app)**: an AI job-search workspace for South Asian tech job seekers (Next.js, FastAPI), released through GitHub Actions with OIDC deployment.
 
-<img
-  src="https://avatars.githubusercontent.com/u/148976917?v=4"
-  width="170"
-  height="170"
-  style="border-radius:50%;"
-  alt="MD. Mahmudun Nobi"
-/>
+### Before that
 
-</a>
+- Led Q-Bit Coders, a 14-person cross-functional team at Join Venture AI, and led the AI work on $250K+ of client projects (May 2025 to Apr 2026).
+- **[ACORD extractor](https://github.com/Nobi004/accord25_extractor)**: offline document AI for confidential insurance forms. OCR plus rules turn dense scans into 13 schema-validated JSON fields, and low-confidence fields go to human review.
+- **Voice Mind**: a RAG voice assistant (FAISS, Django, AWS EC2) with 1,000+ installs. Closed source.
+- Two IEEE conference papers (ICEESI 2026, NCIM 2025) on attention-guided fault detection and image colorization.
 
-<br/>
+### Tools I use most
 
-<a href="https://github.com/Nobi004">
-  <img src="https://img.shields.io/badge/GitHub-Nobi004-0F172A?style=flat-square&logo=github&logoColor=white" />
-</a>
+Python · Go · TypeScript · FastAPI · LangGraph · MCP · Docker · GitHub Actions · AWS EC2 · PostgreSQL
 
-</td>
+### Contact
 
-<td width="75%" align="left">
-
-# MD. Mahmudun Nobi
-
-### AI Systems Architect · Generative AI Engineer · Researcher
-
-Designing reliable intelligent systems across **reasoning, agents, retrieval, inference, evaluation, and execution**.
-
-I work at the boundary between **AI models and production systems** — designing the runtime, data flow, memory, tools, evaluation, governance, and infrastructure that make intelligent behavior reliable.
-
-**Dhaka, Bangladesh → Global AI Systems**
-
-<br/>
-
-<a href="https://github.com/Nobi004">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/nobi004/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:mdmnb435@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-> **Models are components of an intelligent system — not the system itself.**
-
-</div>
-
----
-
-# 🧠 Engineering Thesis
-
-I approach AI as a **systems problem**, not simply a model-selection problem.
-
-Modern intelligent applications sit at the intersection of:
-
-**models · context · memory · retrieval · tools · execution · evaluation · governance · infrastructure**
-
-My work focuses on designing the boundaries between those components so that intelligent behavior can be:
-
-- **tested**
-- **observed**
-- **constrained**
-- **reproduced**
-- **evaluated**
-- **evolved**
-
-The objective is not simply to make an AI system produce an answer.
-
-The objective is to build systems where we can understand:
-
-> **Why did the system behave this way, what state influenced it, what actions were available, what constraints applied, and how can the behavior be improved?**
-
----
-
-# ⚙️ What I Build
-
-<table>
-<tr>
-<td width="50%">
-
-### 🧠 Intelligent Systems
-
-- Agent runtimes
-- Reasoning workflows
-- Memory architectures
-- Planning systems
-- Tool execution
-- State management
-
-</td>
-
-<td width="50%">
-
-### 📄 Intelligent Document Systems
-
-- OCR pipelines
-- Document understanding
-- Layout-aware extraction
-- Spatial reasoning
-- Structured outputs
-- Validation & confidence routing
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-### ⚡ AI Infrastructure
-
-- LLM evaluation
-- Regression testing
-- Inference optimization
-- Model integration
-- Observability
-- Offline / local AI
-
-</td>
-
-<td>
-
-### 🔬 Applied Intelligence
-
-- Computer vision
-- Voice AI
-- Automation systems
-- Domain-specific AI
-- Research prototypes
-- Production AI pipelines
-
-</td>
-</tr>
-</table>
-
----
-
-# 🚀 Current Focus
-
-## AURA — Adaptive Unified Reasoning Agent
-
-**AURA is my primary research and engineering project.**
-
-An offline-first intelligent agent architecture designed around:
-
-```text
-                    ┌──────────────────────┐
-                    │       COGNITION      │
-                    │ Reasoning · Planning │
-                    │ Memory · Reflection  │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │       RUNTIME        │
-                    │ Events · State       │
-                    │ Capabilities         │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │      GOVERNANCE      │
-                    │ Policy · Validation  │
-                    │ Safety · Constraints │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │      EXECUTION       │
-                    │ Tools · Actions      │
-                    │ Environment          │
-                    └──────────────────────┘
+[LinkedIn](https://www.linkedin.com/in/nobi004) · [Portfolio](https://mahamudunnobi.vercel.app) · mdmnb435@gmail.com
